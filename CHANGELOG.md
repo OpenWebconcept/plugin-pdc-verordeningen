@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Version 1.1.0
+
+### Chore
+
+-   Declare OpenPDC Base in the `Requires Plugins` plugin header
+
 ## Version 1.0.8
 
 ### Fix
