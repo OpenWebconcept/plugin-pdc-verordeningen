@@ -5,6 +5,7 @@
  * Plugin URI:        https://www.openwebconcept.nl
  * Description:       PDC Verordeningen
  * Version:           1.0.8
+ * Requires Plugins:  pdc-base
  * Author:            Yard Internet
  * Author URI:        https://www.yardinternet.nl/
  * License:           GPL-3.0
