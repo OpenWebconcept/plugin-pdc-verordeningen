@@ -3,6 +3,12 @@
 ## Setup
 Add verordeningen to the repository, and allows to insert them where needed in the PDC item.
 
+### Requirements ###
+
+The following plugins must be installed and active:
+
+* [OpenPDC Base](https://github.com/OpenWebconcept/plugin-pdc-base)
+
 ### How do I get set up? ###
 
 * Unzip and/or move all files to the /wp-content/plugins/pdc-verordeningen directory
